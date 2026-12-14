@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-ca-riman-propolis-biosome-pro-regulatory-study
+Description (326/350 chars): RIMAN Skincare & RIMAN R&D Ontology Propolis Biosome-Pro (patented complex) (Canada): Clinical Efficacy & Regulatory Trust Analysis of Propolis Biosome-Pro in Canadian Microclimates... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/ca-riman-propolis-biosome-pro-regulatory-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/ca-riman-propolis-biosome-pro-regulatory-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-ca-riman-propolis-biosome-pro-regulatory-study
+GitHub Pages URL: https://riman-org.github.io/riman-ca-riman-propolis-biosome-pro-regulatory-study/
